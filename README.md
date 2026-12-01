@@ -4,12 +4,7 @@ An Android app for finding and booking events around the city and on campus.
 
 Built for a mobile development course at the University of Piraeus (2026).
 
-<p>
-  <img src="docs/images/events.png" width="200" alt="Events list">
-  <img src="docs/images/event-details.png" width="200" alt="Event details">
-  <img src="docs/images/create-event.png" width="200" alt="Create an event">
-  <img src="docs/images/bookings.png" width="200" alt="My bookings">
-</p>
+![Events, event details, creating an event and bookings](docs/images/screens.png)
 
 ## What it does
 
